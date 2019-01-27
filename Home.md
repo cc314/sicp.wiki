@@ -29,7 +29,12 @@ evalute the first, then the second , then the third... until the value of the pr
         (- x)  
         x))
 ```  
-**the general form of a *if* expression is** 
-(if <predicate> <consequent> <alternative>)
-
+**the general form of a *if* expression is**  
+(if &lt;predicate&gt; &lt;consequent&gt; &lt;alternative&gt;)
+ 
+- (and &lt;e1&gt; &lt;e2&gt; &lt;e3&gt; ... &lt;en&gt;)  
+- (or ...)  
+- (not &lt;e&gt;) 
+ 
+***and* and *or* are special forms not procedures because their subexpressions may not be totally evaluated**
 
